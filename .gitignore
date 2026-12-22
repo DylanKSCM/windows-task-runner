@@ -1,0 +1,19 @@
+# Never commit real exports, mail or secrets
+*.xlsx
+*.xlsb
+*.xls
+*.csv
+!/sample_data/*.csv
+*.msg
+*.eml
+.env*
+
+# Generated at run time (real logs and task backups carry real task names and paths)
+/demo_output/
+/launcher/logs/
+/scheduler/task_backups/
+/scheduler/*.tsv
+/tests/test_output/
+/tools/watch_output/
+__pycache__/
+*.log
